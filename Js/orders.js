@@ -161,7 +161,7 @@ function deleteOrder(id) {
         position: "top-end",
         title: "Xoá Thành Công",
         text: "Đơn hàng đã được xoá",
-        timer: 300,
+        timer: 600,
         showConfirmButton: false,
         timerProgressBar: true,
       }).then(() => {

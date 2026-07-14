@@ -75,7 +75,7 @@
     "id": 9,
     "name": "Berry Mousse",
     "price": 445000,
-    "image": "images/a7.jpg",
+    "image": "images/n1.png",
     "category": "mousse",
     "categoryName": "Bánh Mousse",
     "description": "Mousse berry thơm mát với vị chua nhẹ từ các loại quả mọng."
@@ -84,7 +84,7 @@
     "id": 10,
     "name": "Sweet Vanilla",
     "price": 620000,
-    "image": "images/a1.jpg",
+    "image": "images/m1.png",
     "category": "birthday-cake",
     "categoryName": "Bánh Sinh Nhật",
     "description": "Bánh sinh nhật vani mềm xốp phủ kem tươi."
@@ -93,7 +93,7 @@
     "id": 11,
     "name": "Chocolate Dream",
     "price": 650000,
-    "image": "images/a2.jpg",
+    "image": "images/m2.png",
     "category": "birthday-cake",
     "categoryName": "Bánh Sinh Nhật",
     "description": "Bánh chocolate sang trọng dành cho các buổi tiệc sinh nhật."
@@ -102,7 +102,7 @@
     "id": 12,
     "name": "Fresh Fruit Cake",
     "price": 670000,
-    "image": "images/a3.jpg",
+    "image": "images/m3.png",
     "category": "birthday-cake",
     "categoryName": "Bánh Sinh Nhật",
     "description": "Bánh kem trái cây tươi với vị ngọt thanh."
@@ -111,7 +111,7 @@
     "id": 13,
     "name": "White Blossom",
     "price": 630000,
-    "image": "images/A4.webp",
+    "image": "images/m4.png",
     "category": "birthday-cake",
     "categoryName": "Bánh Sinh Nhật",
     "description": "Chiếc bánh mang phong cách tối giản, tinh tế và sang trọng."
@@ -147,7 +147,7 @@
     "id": 17,
     "name": "Peach Tea",
     "price": 55000,
-    "image": "images/n1.jpg",
+    "image": "images/G1.jpeg",
     "category": "juice",
     "categoryName": "Nước Ép & Trà",
     "description": "Trà đào thanh mát với miếng đào tươi."
@@ -156,7 +156,7 @@
     "id": 18,
     "name": "Lychee Tea",
     "price": 52000,
-    "image": "images/n2.png",
+    "image": "images/G2.jpeg",
     "category": "juice",
     "categoryName": "Nước Ép & Trà",
     "description": "Trà vải thơm dịu, giải nhiệt ngày hè."
@@ -165,7 +165,7 @@
     "id": 19,
     "name": "Orange Juice",
     "price": 50000,
-    "image": "images/n3.jpg",
+    "image": "images/G3.jpeg",
     "category": "juice",
     "categoryName": "Nước Ép & Trà",
     "description": "Nước ép cam nguyên chất giàu vitamin C."
@@ -174,7 +174,7 @@
     "id": 20,
     "name": "Mixed Fruit Juice",
     "price": 58000,
-    "image": "images/n4.jpg",
+    "image": "images/G4.jpeg",
     "category": "juice",
     "categoryName": "Nước Ép & Trà",
     "description": "Nước ép trái cây tổng hợp tươi mát và bổ dưỡng."

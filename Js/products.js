@@ -179,12 +179,47 @@ function renderProducts(products) {
   document.getElementById("categoriesContainer").innerHTML = html;
 }
 
-document.getElementById("searchInput").addEventListener("input", function () {
-  const keyword = this.value.trim().toLowerCase();
+// document.getElementById("searchInput").addEventListener("input", function () {
+//   const keyword = this.value.trim().toLowerCase();
 
-  const filtered = allProducts.filter((product) =>
-    product.name.toLowerCase().includes(keyword),
-  );
+//   const filtered = allProducts.filter((product) =>
+//     product.name.toLowerCase().includes(keyword);
+
+//   );
+
+//   renderProducts(filtered);
+// });
+
+document.getElementById("searchInput").addEventListener("input", function () {
+  const keyword = this.value.trim();
+
+  if (keyword === "") {
+    renderProducts(allProducts);
+    return;
+  }
+
+  const searchText = removeVietnamese(keyword);
+
+  const searchPrice = Number(keyword.replace(/\D/g, ""));
+  const isNumber = keyword.replace(/\D/g, "") !== "";
+
+  const filtered = allProducts.filter((product) => {
+    // Search theo tên
+    const matchName = removeVietnamese(product.name).includes(searchText);
+
+    // Search theo giá
+    const matchPrice =
+      isNumber && product.price.toString().includes(searchPrice.toString());
+
+    return matchName || matchPrice;
+  });
 
   renderProducts(filtered);
 });
+
+function removeVietnamese(str) {
+  return str
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
