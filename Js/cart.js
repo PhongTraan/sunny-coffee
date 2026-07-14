@@ -54,7 +54,7 @@ function renderCart() {
 
         <button class="delete-btn"
                 onclick="removeItem(${product.id})">
-          🗑 Xóa
+          Xóa
         </button>
 
       </div>
